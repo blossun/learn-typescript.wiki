@@ -1,0 +1,1 @@
+- [강의 필기 정리 커밋 PR](https://github.com/blossun/learn-typescript/pull/1)
